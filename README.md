@@ -30,6 +30,24 @@ The results demonstrate substantial sensitivity to terrain and population repres
 
 These scenarios indicate conditional exposure rather than flood probabilities, predicted damage or exact future inundation.
 
+## Spatial analysis outputs
+
+### Coastal flood extent
+
+![Coastal flood extent](maps/flood-extent-lidar.png)
+
+### Terrain model sensitivity
+
+![Terrain model comparison](maps/terrain-model-comparison.png)
+
+### Population exposure
+
+![Population exposure](maps/population-exposure.png)
+
+### Socioeconomic vulnerability
+
+![Exposure and vulnerability profile](maps/exposure-vulnerability-profile.png)
+
 ## Technical skills
 
 - ArcGIS Pro
