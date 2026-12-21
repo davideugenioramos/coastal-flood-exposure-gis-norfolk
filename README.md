@@ -58,6 +58,10 @@ These scenarios indicate conditional exposure rather than flood probabilities, p
 
 Contains OS data © Crown copyright and database right 2026.
 
+© Environment Agency copyright and/or database right 2022. All rights reserved.
+
+WorldPop: Bondarenko et al. (2025), [DOI: 10.5258/SOTON/WP00839](https://doi.org/10.5258/SOTON/WP00839).
+
 The maps present academic research outputs produced using ArcGIS Pro. They are intended for comparative flood exposure analysis, not operational flood forecasting.
 
 Third-party datasets and basemaps remain subject to their respective licensing conditions.
