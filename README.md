@@ -1,35 +1,54 @@
-# Coastal Flood Exposure and Sea-Level Rise Analysis — Norfolk, UK
+# Coastal Flood Exposure and Sea-Level Rise Analysis | Norfolk, UK
 
 ## Project overview
 
-MSc dissertation completed at the University of Leicester in 2026, investigating coastal flood exposure and modelling sensitivity under different sea-level rise scenarios.
+MSc dissertation completed at the University of Leicester in 2026.
 
-The project explores how terrain resolution, population data and modelling assumptions influence estimates of coastal flood exposure.
+This research developed a GIS-based coastal flood screening framework to assess landscape inundation, population exposure, buildings and critical infrastructure under different sea-level rise scenarios in Norfolk, UK.
 
-## Methodology
+## Data and methodology
 
-- GIS-based coastal inundation modelling.
-- Sea-level rise scenarios of 0.5 m, 1.0 m and 2.0 m.
-- Comparison of 2 m LiDAR and 50 m OS Terrain digital elevation models.
-- Population exposure analysis using Census LSOA, Output Area and WorldPop 100 m data.
-- Spatial assessment of building footprints and critical infrastructure.
-- Analysis of socioeconomic deprivation using the Index of Multiple Deprivation 2025.
-- Sensitivity analysis and assessment of modelling uncertainty.
+- Study area covering approximately 5,384 km².
+- Six inundation scenarios combining three sea-level rise thresholds (0.5 m, 1 m and 2 m) and two terrain models.
+- Comparison of 2 m LiDAR and 50 m OS Terrain data.
+- Coastal connectivity modelling using an elevation-threshold approach.
+- Population exposure assessment using Census OA, LSOA and WorldPop 100 m data.
+- Spatial analysis of 354,744 building footprints.
+- Critical infrastructure and socioeconomic deprivation analysis using IMD 2025.
+- Statistical analysis using Spearman rank correlation, Monte Carlo permutation testing and False Discovery Rate correction.
+- Data validation, quality assurance and sensitivity analysis.
+
+## Key results
+
+| Sea-level rise threshold | LiDAR 2 m inundation | OS Terrain 50 inundation | Estimated population exposure (LiDAR 2 m, OA method) |
+|---|---:|---:|---:|
+| 0.5 m | 19.02 km² | 314.44 km² | 1,016 |
+| 1.0 m | 175.53 km² | 464.58 km² | 9,511 |
+| 2.0 m | 270.92 km² | 655.87 km² | 28,561 |
+
+The results demonstrate substantial sensitivity to terrain and population representation, highlighting the importance of dataset selection when assessing coastal flood exposure.
+
+These scenarios indicate conditional exposure rather than flood probabilities, predicted damage or exact future inundation.
 
 ## Technical skills
 
 - ArcGIS Pro
-- Raster and vector analysis
-- Spatial geoprocessing
-- Digital elevation modelling
-- Spatial overlay and exposure analysis
-- Geospatial data visualisation
-- Cartography
+- Python and Jupyter Notebook
+- Raster and vector geoprocessing
+- Spatial data integration and validation
+- LiDAR and digital terrain modelling
+- Spatial overlay and exposure assessment
+- Statistical analysis
 - Environmental risk assessment
+- Cartography and data visualisation
 
-## Study area
+## Professional applications
 
-Norfolk, England, United Kingdom.
+- Climate change adaptation
+- Coastal flood risk screening
+- Environmental consultancy
+- Urban and infrastructure planning
+- Geospatial decision support
 
 ## Author
 
