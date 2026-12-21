@@ -48,6 +48,20 @@ These scenarios indicate conditional exposure rather than flood probabilities, p
 
 ![Exposure and vulnerability profile](maps/exposure-vulnerability-profile.png)
 
+## Data sources and attribution
+
+- Environment Agency — LiDAR Composite DTM (2 m).
+- Ordnance Survey — OS Terrain 50, tidal-water features and coastline data.
+- Office for National Statistics — Census 2021 and administrative boundaries.
+- WorldPop — 100 m constrained population estimates (R2025A v1).
+- Ministry of Housing, Communities and Local Government — English Indices of Deprivation 2025.
+
+Contains OS data © Crown copyright and database right 2026.
+
+The maps present academic research outputs produced using ArcGIS Pro. They are intended for comparative flood exposure analysis, not operational flood forecasting.
+
+Third-party datasets and basemaps remain subject to their respective licensing conditions.
+
 ## Technical skills
 
 - ArcGIS Pro
